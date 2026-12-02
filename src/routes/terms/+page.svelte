@@ -11,7 +11,7 @@
     <h2 class="text-xl font-semibold">Updated: 29/09/2026 (dd/mm/yyyy)</h2>
   </div>
 
-  <Link href="/terms/previous" title="View previous versions">
+  <Link href="terms/previous" title="View previous versions">
     <Calendar />View previous versions
   </Link>
 

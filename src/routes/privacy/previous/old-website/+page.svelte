@@ -10,7 +10,7 @@
     <h2 class="text-xl font-semibold">Until: 01/05/2026</h2>
   </div>
 
-  <Link href="/privacy/previous" title="Back to list">
+  <Link href="privacy/previous" title="Back to list">
     <ArrowLeft />Back to list
   </Link>
 

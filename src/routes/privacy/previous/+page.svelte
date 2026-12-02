@@ -1,4 +1,7 @@
 <script lang="ts">
+  import { resolve } from '$app/paths';
+  import type { Path } from '$app/types';
+
   const { data } = $props();
 </script>
 
@@ -12,13 +15,21 @@
 
   <ol>
     <li class="group w-full border-zinc-300 py-2 not-last:border-b-2 dark:border-zinc-700">
-      <a href="/privacy" title="Current Policy" class="block w-full group-hover:underline">
+      <a
+        href={resolve('privacy')}
+        title="Current Policy"
+        class="block w-full group-hover:underline"
+      >
         Current Policy
       </a>
     </li>
     {#each data.pages as page (page)}
       <li class="group w-full border-zinc-300 py-2 not-last:border-b-2 dark:border-zinc-700">
-        <a href="/privacy/previous/{page}" title={page} class="block w-full group-hover:underline">
+        <a
+          href={resolve(`privacy/previous/${page}` as Path)}
+          title={page}
+          class="block w-full group-hover:underline"
+        >
           {page}
         </a>
       </li>
