@@ -1,7 +1,7 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import Alert from '$lib/components/Alert.svelte';
-  import Link from '$lib/components/Link.svelte';
+  import Alert from '#lib/components/Alert.svelte';
+  import Link from '#lib/components/Link.svelte';
   import { Calendar } from '@lucide/svelte';
 </script>
 
@@ -18,19 +18,25 @@
 
   <p>
     This document explains how Titanium treats your data.
-    <strong
-      >Please note that this Privacy Policy only applies to the official main Titanium bot instance.
-      When using other Titanium instances, please refer to their own Privacy Policies.</strong
-    >
+    <strong>
+      Please note that this Privacy Policy only applies to the official main Titanium bot instance.
+      When using other Titanium instances, please refer to their own Privacy Policies.
+    </strong>
   </p>
 
   <section class="flex flex-col gap-2.5" id="definitions">
     <h2 class="text-xl font-semibold">Definitions</h2>
     <ul class="list-inside list-disc">
-      <li><span class="italic">"bot"</span> - an app developed for Discord.</li>
       <li>
-        <span class="italic">"Titanium", "Titanium Bot", "the bot"</span> - the Titanium Discord bot.
+        <span class="italic">"bot"</span>
+        - an app developed for Discord.
       </li>
+
+      <li>
+        <span class="italic">"Titanium", "Titanium Bot", "the bot"</span>
+        - the Titanium Discord bot.
+      </li>
+
       <li><span class="italic">"we", "us"</span> - Restart.</li>
       <li>
         <span class="italic">"guild"</span> - a Discord server.
@@ -244,9 +250,9 @@
       <li>Developer information about the error</li>
       <li>Time the command was ran at</li>
       <li>
-        Guild the command was ran in <span class="italic"
-          >(not collected if the bot is not in the guild)</span
-        >
+        Guild the command was ran in <span class="italic">
+          (not collected if the bot is not in the guild)
+        </span>
       </li>
       <li>User that ran the command</li>
     </ul>
@@ -338,7 +344,9 @@
     </p>
     <ul class="list-inside list-decimal">
       <li>Log into the web dashboard, and select your server.</li>
+
       <li>In the general settings tab, turn off the "Delete data after 3 days" option.</li>
+
       <li>
         Kick Titanium from your server. Data will be removed automatically. If Titanium is down /
         offline when you kick it, data will be removed when the bot next comes online.
@@ -420,6 +428,7 @@
     </p>
     <ul class="list-inside list-disc">
       <li>A public announcement informing users that the breach has occurred</li>
+
       <li>
         Attempt to contact affected users individually with more info about the data that was
         accessed if applicable
@@ -439,9 +448,10 @@
     <h2 class="text-xl font-semibold">Contact Us</h2>
     <p>
       If you wish to contact us about a privacy related concern (policy enquiry, data access
-      request, etc.), please join the <a href={resolve('/server')} target="_blank"
-        >support Discord server</a
-      >, then create a ticket. We will attempt to get back to you ASAP regarding your concern.
+      request, etc.), please join the
+
+      <a href={resolve('server')} target="_blank">support Discord server</a>, then create a ticket.
+      We will attempt to get back to you ASAP regarding your concern.
     </p>
   </section>
 </div>

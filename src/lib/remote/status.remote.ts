@@ -1,14 +1,14 @@
 import { query } from '$app/server';
-import { env } from '$env/dynamic/private';
+import { TITANIUM_URL } from '$app/env/private';
 
-import { historicPingAvg } from '$lib/server/db/schema';
-import { db } from '$lib/server/db';
+import { historicPingAvg } from '#lib/server/db/schema.ts';
+import { db } from '#lib/server/db/index.ts';
 
-import type { botStatus } from '$lib/interfaces/status';
+import type { botStatus } from '#lib/interfaces/status.ts';
 
 export const getStatus = query(async () => {
   try {
-    const statsRequeset = await fetch(`${env.TITANIUM_URL}/status`);
+    const statsRequeset = await fetch(`${TITANIUM_URL}/status`);
     if (!statsRequeset.ok) {
       return { connected: false } as botStatus;
     }

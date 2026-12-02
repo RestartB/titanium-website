@@ -1,6 +1,6 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import Collapsible from '$lib/components/Collapsible.svelte';
+  import Collapsible from '#lib/components/Collapsible.svelte';
 </script>
 
 <div class="mx-auto flex w-full max-w-7xl flex-col gap-4 p-8">
@@ -9,6 +9,7 @@
   >
     About
   </h1>
+
   <p>Find answers to various frequently asked questions about Titanium below.</p>
 
   <div class="flex w-full flex-col gap-3">
@@ -69,10 +70,11 @@
     </Collapsible>
 
     <Collapsible title="How can I submit bug reports or feature requests?">
-      The best way to submit bug reports or feature requests is to create a post in the <a
-        class="underline"
-        href={resolve('/server')}>Discord server</a
-      >, or use the <code>/feedback</code> command. You can also create an issue in the
+      The best way to submit bug reports or feature requests is to create a post in the
+      <a class="underline" href={resolve('server')}>Discord server</a>, or use the
+      <code>/feedback</code>
+      command. You can also create an issue in the
+
       <a class="underline" href="https://github.com/RestartB/Titanium/issues">GitHub repository</a>.
     </Collapsible>
 

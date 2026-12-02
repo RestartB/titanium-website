@@ -1,11 +1,11 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { getStats } from '$lib/remote/stats.remote';
+  import { getStats } from '#lib/remote/stats.remote.ts';
 
-  import LinkButton from '$lib/components/LinkButton.svelte';
-  import Embed from '$lib/components/embeds/Embed.svelte';
-  import EmbedField from '$lib/components/embeds/EmbedField.svelte';
-  import restart from '$lib/assets/restart.png?enhanced';
+  import LinkButton from '#lib/components/LinkButton.svelte';
+  import Embed from '#lib/components/embeds/Embed.svelte';
+  import EmbedField from '#lib/components/embeds/EmbedField.svelte';
+  import restart from '#lib/assets/restart.png?enhanced';
   import {
     Plus,
     LayoutDashboard,
@@ -24,10 +24,10 @@
 <section class="flex h-100 w-full flex-col items-center justify-center p-8">
   <div class="flex flex-col justify-center gap-4 sm:flex-row sm:items-center sm:gap-8">
     <enhanced:img
-      src="$lib/assets/logo.svg"
+      src="#lib/assets/logo.svg"
       class="h-30 w-fit rounded-xl shadow-xl"
       alt="Titanium Logo"
-    />
+    ></enhanced:img>
     <div>
       <h1
         class="bg-linear-to-r from-zinc-500 to-zinc-800 bg-clip-text text-7xl font-bold text-transparent dark:from-zinc-100 dark:to-zinc-400"
@@ -37,14 +37,14 @@
       <p class="text-3xl">Your multipurpose Discord bot.</p>
     </div>
   </div>
+
   <div class="mt-4 flex flex-wrap items-center justify-center gap-2">
-    <LinkButton href={resolve('/invite')} class="rounded-full!" title="Add Bot">
-      <Plus />
-      Add Bot
+    <LinkButton href={resolve('invite')} class="rounded-full!" title="Add Bot">
+      <Plus /> Add Bot
     </LinkButton>
+
     <LinkButton href="https://dash.titanium.fyi" class="rounded-full!" title="Dashboard">
-      <LayoutDashboard />
-      Dashboard
+      <LayoutDashboard /> Dashboard
     </LinkButton>
   </div>
 </section>
@@ -84,10 +84,10 @@
     <div class="w-full max-w-80 shrink-0">
       <div class="mb-2 flex items-center gap-2">
         <enhanced:img
-          src="$lib/assets/default.png"
+          src="#lib/assets/default.png"
           class="h-12 w-12 rounded-full"
           alt="Default Discord PFP"
-        />
+        ></enhanced:img>
         <div>
           <p class="font-bold">ShutdownB</p>
           <p>I'm the REAL restartb...</p>
@@ -95,11 +95,8 @@
       </div>
 
       <div class="mb-2 flex gap-2">
-        <enhanced:img
-          src="$lib/assets/logo.svg"
-          class="h-12 w-12 rounded-full"
-          alt="Titanium Logo"
-        />
+        <enhanced:img src="#lib/assets/logo.svg" class="h-12 w-12 rounded-full" alt="Titanium Logo"
+        ></enhanced:img>
         <div class="w-full flex-1">
           <p class="font-bold">Titanium</p>
           <Embed
@@ -141,11 +138,8 @@
   <section class="flex flex-col gap-8 md:flex-row md:items-center">
     <div class="w-full max-w-80 shrink-0">
       <div class="mb-2 flex items-center gap-2">
-        <enhanced:img
-          src="$lib/assets/logo.svg"
-          class="h-12 w-12 rounded-full"
-          alt="Titanium Logo"
-        />
+        <enhanced:img src="#lib/assets/logo.svg" class="h-12 w-12 rounded-full" alt="Titanium Logo"
+        ></enhanced:img>
         <div>
           <p class="font-bold">Titanium</p>
           <p>5 🔥 | @restartb | #important</p>
@@ -219,7 +213,9 @@
   <section class="flex flex-col gap-8 md:flex-row md:items-center">
     <div class="w-full max-w-80 shrink-0">
       <div class="mb-2 flex items-center gap-2">
-        <enhanced:img src={restart} class="h-12 w-12 rounded-full" alt="Default Discord PFP" />
+        <enhanced:img src={restart} class="h-12 w-12 rounded-full" alt="Default Discord PFP"
+        ></enhanced:img>
+
         <div>
           <p class="font-bold">Restart</p>
           <p>t!bee</p>
@@ -227,11 +223,8 @@
       </div>
 
       <div class="mb-2 flex gap-2">
-        <enhanced:img
-          src="$lib/assets/logo.svg"
-          class="h-12 w-12 rounded-full"
-          alt="Titanium Logo"
-        />
+        <enhanced:img src="#lib/assets/logo.svg" class="h-12 w-12 rounded-full" alt="Titanium Logo"
+        ></enhanced:img>
         <div class="w-full flex-1">
           <p class="font-bold">Titanium</p>
           <p>
@@ -265,10 +258,10 @@
   <section class="flex flex-col gap-8 md:flex-row-reverse md:items-center">
     <div class="w-full max-w-80 shrink-0">
       <enhanced:img
-        src="$lib/assets/dashboard.png"
+        src="#lib/assets/dashboard.png"
         class="rounded-lg border-2 border-zinc-300 dark:border-zinc-700"
         alt="Titanium Dashboard's home page"
-      />
+      ></enhanced:img>
     </div>
 
     <div class="flex-1">
@@ -310,13 +303,12 @@
   </h1>
 
   <div class="mt-2 flex flex-wrap items-center justify-center gap-2">
-    <LinkButton href={resolve('/invite')} class="rounded-full!" title="Add Bot">
-      <Plus />
-      Add Bot
+    <LinkButton href={resolve('invite')} class="rounded-full!" title="Add Bot">
+      <Plus /> Add Bot
     </LinkButton>
+
     <LinkButton href="https://dash.titanium.fyi" class="rounded-full!" title="Dashboard">
-      <LayoutDashboard />
-      Dashboard
+      <LayoutDashboard /> Dashboard
     </LinkButton>
   </div>
 </section>

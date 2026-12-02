@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { getHistoricPing, getStatus } from '$lib/remote/status.remote';
+  import { getHistoricPing, getStatus } from '#lib/remote/status.remote.ts';
 
   import { Plot, Line } from 'svelteplot';
   import { Check, TriangleAlert, LoaderCircle, X } from '@lucide/svelte';
   import { onDestroy, onMount } from 'svelte';
-  import type { botStatus } from '$lib/interfaces/status';
+  import type { botStatus } from '#lib/interfaces/status.ts';
 
   const statusQuery = getStatus();
   const pingsQuery = getHistoricPing();
@@ -114,7 +114,7 @@
     class="flex w-full flex-col items-center gap-4 rounded-lg border-2 border-zinc-300 bg-zinc-200 p-4 xxs:flex-row dark:border-zinc-700 dark:bg-zinc-800"
   >
     <div class="flex items-center gap-4">
-      <enhanced:img src="$lib/assets/logo.svg" alt="Titanium Logo" class="h-12 w-12 rounded-lg" />
+      <enhanced:img src="#lib/assets/logo.svg" alt="Titanium Logo" class="h-12 w-12 rounded-lg" />
       <div>
         <p class="text-xl font-bold">Titanium</p>
         <p>The main, public version of Titanium.</p>

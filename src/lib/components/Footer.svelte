@@ -23,19 +23,19 @@
         Source Code
       </a>
       <a
-        href={resolve('/server')}
+        href={resolve('server')}
         class="transition-all hover:font-bold hover:text-zinc-700 hover:dark:text-zinc-300"
       >
         Support Server
       </a>
       <a
-        href={resolve('/terms')}
+        href={resolve('terms')}
         class="transition-all hover:font-bold hover:text-zinc-700 hover:dark:text-zinc-300"
       >
         Terms of Use
       </a>
       <a
-        href={resolve('/privacy')}
+        href={resolve('privacy')}
         class="transition-all hover:font-bold hover:text-zinc-700 hover:dark:text-zinc-300"
       >
         Privacy Policy

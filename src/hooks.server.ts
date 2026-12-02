@@ -1,15 +1,15 @@
-import { env } from '$env/dynamic/private';
+import { TITANIUM_URL } from '$app/env/private';
 import cron from 'node-cron';
 
 import { desc, gte, lte } from 'drizzle-orm';
-import { db } from '$lib/server/db';
-import { historicPing, historicPingAvg } from '$lib/server/db/schema';
+import { db } from '#lib/server/db/index.ts';
+import { historicPing, historicPingAvg } from '#lib/server/db/schema.ts';
 
-import type { botStatus } from '$lib/interfaces/status';
+import type { botStatus } from '#lib/interfaces/status.ts';
 
 const task = cron.schedule('* * * * *', async () => {
   try {
-    const request = await fetch(`${env.TITANIUM_URL}/status`);
+    const request = await fetch(`${TITANIUM_URL}/status`);
 
     if (!request.ok) {
       console.error(

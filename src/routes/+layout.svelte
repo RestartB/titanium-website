@@ -4,8 +4,8 @@
   import { onNavigate } from '$app/navigation';
   import { page } from '$app/state';
 
-  import Header from '$lib/components/Header.svelte';
-  import Footer from '$lib/components/Footer.svelte';
+  import Header from '#lib/components/Header.svelte';
+  import Footer from '#lib/components/Footer.svelte';
 
   import type { LayoutProps } from './$types';
 
@@ -19,6 +19,7 @@
   type PagePath = keyof typeof pages;
 
   onNavigate((navigation) => {
+    if (navigation.shallow && navigation.type === 'goto') return;
     if (!document.startViewTransition) return;
     if (
       !navigation.to ||

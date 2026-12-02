@@ -1,7 +1,7 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import Alert from '$lib/components/Alert.svelte';
-  import Link from '$lib/components/Link.svelte';
+  import Alert from '#lib/components/Alert.svelte';
+  import Link from '#lib/components/Link.svelte';
   import { ArrowLeft } from '@lucide/svelte';
 </script>
 
@@ -17,19 +17,25 @@
   </Link>
 
   <p>
-    This document explains how Titanium treats your data. <span class="font-bold"
-      >Please note that this Privacy Policy only applies to the official main Titanium bot instance.
-      When using other Titanium instances, please refer to their own Privacy Policies.</span
-    >
+    This document explains how Titanium treats your data. <span class="font-bold">
+      Please note that this Privacy Policy only applies to the official main Titanium bot instance.
+      When using other Titanium instances, please refer to their own Privacy Policies.
+    </span>
   </p>
 
   <section class="flex flex-col gap-2.5" id="definitions">
     <h2 class="text-xl font-semibold">Definitions</h2>
     <ul class="list-inside list-disc">
-      <li><span class="italic">"bot"</span> - an app developed for Discord.</li>
       <li>
-        <span class="italic">"Titanium", "Titanium Bot", "the bot"</span> - the Titanium Discord bot.
+        <span class="italic">"bot"</span>
+        - an app developed for Discord.
       </li>
+
+      <li>
+        <span class="italic">"Titanium", "Titanium Bot", "the bot"</span>
+        - the Titanium Discord bot.
+      </li>
+
       <li><span class="italic">"we"</span> - Restart.</li>
       <li>
         <span class="italic">"guild"</span> - a Discord server. Not to be confused with the bot
@@ -117,9 +123,9 @@
 
     <h4>Opting Out</h4>
     <p>
-      You can optionally opt out of leaderboard data collection. To do this, use the <code
-        >/leaderboard opt-out</code
-      >
+      You can optionally opt out of leaderboard data collection. To do this, use the <code>
+        /leaderboard opt-out
+      </code>
       command. When you opt out, your user ID will be stored in an SQL table. If your user ID is in that
       table, no information will be processed or stored for the leaderboard. in any servers that have
       the Titanium leaderboard enabled. If you have opted out previously and want to opt back in, use
@@ -218,9 +224,9 @@
       <li>Developer information about the error</li>
       <li>Time the command / context menu item was ran at</li>
       <li>
-        Guild the command / context menu item was ran in <span class="italic"
-          >(not collected if the bot is not in the guild)</span
-        >
+        Guild the command / context menu item was ran in <span class="italic">
+          (not collected if the bot is not in the guild)
+        </span>
       </li>
       <li>User that ran the command / context menu item</li>
     </ul>
@@ -307,6 +313,7 @@
     </p>
     <ul class="list-inside list-disc">
       <li>A public announcement informing users that the breach has occurred</li>
+
       <li>
         Attempt to contact affected users individually with more info about the data that was
         accessed
@@ -326,9 +333,10 @@
     <h2 class="text-xl font-semibold">Contact Us</h2>
     <p>
       If you wish to contact us about a privacy related concern (policy enquiry, data access
-      request, etc.), please join the <a href={resolve('/server')} target="_blank"
-        >support Discord server</a
-      >, then create a ticket. We will attempt to get back to you ASAP regarding your concern.
+      request, etc.), please join the
+
+      <a href={resolve('server')} target="_blank">support Discord server</a>, then create a ticket.
+      We will attempt to get back to you ASAP regarding your concern.
     </p>
   </section>
 </div>

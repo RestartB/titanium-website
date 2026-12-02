@@ -7,15 +7,17 @@
   import { prefersReducedMotion } from 'svelte/motion';
 
   import { X, Menu, House, Info, Wifi, LayoutDashboard, Plus } from '@lucide/svelte';
-  import logo from '$lib/assets/logo.svg';
+  import logo from '#lib/assets/logo.svg';
 
   import type { Component } from 'svelte';
-  import type { Pathname } from '$app/types';
+  import type { Path } from '$app/types';
 
   let menuOpen = $state(false);
   let width = $state(0);
 
-  afterNavigate(() => {
+  afterNavigate(({ shallow, type }) => {
+    if (shallow && type === 'goto') return;
+
     menuOpen = false;
   });
 
@@ -28,7 +30,7 @@
 
 <svelte:window bind:innerWidth={width} />
 
-{#snippet topRowLink(title: string, href: Pathname)}
+{#snippet topRowLink(title: string, href: Path)}
   <a
     href={resolve(href)}
     class="hidden h-full items-center border-y-transparent border-b-zinc-400 px-2 transition-all hover:border-y-4 xs:flex dark:border-b-zinc-500"
@@ -76,10 +78,9 @@
     </a>
     <a
       class="mr-4 ml-2 hidden items-center justify-center gap-1 rounded-lg border border-zinc-400 bg-zinc-300 p-1 px-2 transition-colors hover:bg-zinc-200 xs:flex dark:border-zinc-600 dark:bg-zinc-700 hover:dark:bg-zinc-800"
-      href={resolve('/invite')}
+      href={resolve('invite')}
     >
-      <Plus size={20} />
-      Add Bot
+      <Plus size={20} /> Add Bot
     </a>
 
     <button
@@ -106,9 +107,9 @@
     transition:fly={{ y: prefersReducedMotion.current ? 0 : -10, duration: 200 }}
   >
     {@render menuLink('Home', resolve('/'), page.url.pathname.endsWith('/'), House)}
-    {@render menuLink('About', resolve('/about'), page.url.pathname.endsWith('/about'), Info)}
-    {@render menuLink('Status', resolve('/status'), page.url.pathname.endsWith('/status'), Wifi)}
+    {@render menuLink('About', resolve('about'), page.url.pathname.endsWith('/about'), Info)}
+    {@render menuLink('Status', resolve('status'), page.url.pathname.endsWith('/status'), Wifi)}
     {@render menuLink('Dashboard', 'https://dash.titanium.fyi', false, LayoutDashboard)}
-    {@render menuLink('Add Bot', resolve('/invite'), false, Plus)}
+    {@render menuLink('Add Bot', resolve('invite'), false, Plus)}
   </nav>
 {/if}
