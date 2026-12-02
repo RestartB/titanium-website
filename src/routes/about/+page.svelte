@@ -86,7 +86,12 @@
 
     <Collapsible title="How can I support Titanium?">
       The best way to support Titanium is to use it and share with other people you know! This helps
-      Titanium grow and reach more people. :)
+      Titanium grow and reach more people. You can also leave a star on the <a
+        class="underline"
+        href="https://github.com/RestartB/Titanium"
+      >
+        GitHub repository
+      </a>. :)
     </Collapsible>
   </div>
 </div>
