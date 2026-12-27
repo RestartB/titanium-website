@@ -48,7 +48,7 @@
     "@libsql/client": "0.18.0",
     "@lucide/svelte": "1.96.0",
     "drizzle-orm": "0.45.4",
-    "node-cron": "4.6.0"
+    "node-cron": "4.6.1"
   },
   "imports": {
     "#lib": "./src/lib/index.js",
