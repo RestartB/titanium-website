@@ -42,13 +42,13 @@
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
     "typescript-eslint": "8.77.0",
-    "vite": "8.4.5"
+    "vite": "8.4.6"
   },
   "dependencies": {
     "@libsql/client": "0.18.0",
     "@lucide/svelte": "1.96.0",
     "drizzle-orm": "0.45.4",
-    "node-cron": "4.6.0"
+    "node-cron": "4.6.1"
   },
   "imports": {
     "#lib": "./src/lib/index.js",
