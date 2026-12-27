@@ -13,5 +13,5 @@ export const variables = defineEnvVars({
       return input;
     }
   },
-  DATABASE_URL: { static: true }
+  DATABASE_URL: {}
 });
